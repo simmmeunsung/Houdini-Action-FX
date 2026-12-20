@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.png
+*.pdf
+*.pptx
+output/
+data/train/
+data/test/
+data/val/
+results/
+.env
